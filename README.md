@@ -1,5 +1,5 @@
 # Overview
-This repository contains the code for my master's thesis for MSc Quantum Engineering at ETHZ, titled "Ferroelectric Crossbars for Artificial Neural Networks"
+This repository contains the code for the paper Energy-convergence trade off for the training of neural networks on bio-inspired hardware amd Paul's master's thesis for MSc Quantum Engineering at ETHZ, titled "Ferroelectric Crossbars for Artificial Neural Networks"
 
 # Data
 The raw data is in ```data/LBE247``` and ```data/20241024_LBE247```.
